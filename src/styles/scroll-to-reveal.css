@@ -1,0 +1,39 @@
+
+[data-reveal] {
+    opacity: 0;
+    transform: translate3d(0, 45px, 0);
+    transition:
+        opacity 0.75s cubic-bezier(.2, .65, .3, 1),
+        transform 0.75s cubic-bezier(.2, .65, .3, 1);
+    will-change: opacity, transform;
+}
+
+[data-reveal="left"] {
+    transform: translate3d(-55px, 0, 0);
+}
+
+[data-reveal="right"] {
+    transform: translate3d(55px, 0, 0);
+}
+
+[data-reveal="top"] {
+    transform: translate3d(0, -45px, 0);
+}
+
+[data-reveal="bottom"] {
+    transform: translate3d(0, 45px, 0);
+}
+
+[data-reveal].is-visible {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    [data-reveal] {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}
+    

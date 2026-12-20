@@ -1,0 +1,646 @@
+.hero-section {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    width: 100%;
+    min-height: calc(100vh - 90px);
+    min-height: calc(100svh - 90px);
+    height: calc(100vh - 90px);
+    height: calc(100svh - 90px);
+    padding: 80px 120px 0 120px;
+    overflow: hidden;
+    isolation: isolate;
+    background: transparent;
+}
+
+.hero-section>.particle-canvas {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    flex: 1 1 55%;
+    width: min(55%, var(--container-width));
+    max-width: 760px;
+    margin: 0;
+    padding: 20px 20px 20px 0;
+    animation: heroReveal 1s ease both;
+}
+
+.hero-intro {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 25px;
+    padding: 7px 12px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 90, 31, 0.2);
+    background: rgba(255, 90, 31, 0.06);
+    animation: introFloat 3s ease-in-out infinite;
+}
+
+.intro-dot {
+    width: 7px;
+    height: 7px;
+    flex: 0 0 auto;
+    border-radius: 50%;
+    background: var(--primary-color);
+    box-shadow: 0 0 12px var(--primary-color);
+    animation: dotPulse 1.5s ease-in-out infinite;
+}
+
+.intro-text {
+    color: var(--primary-light);
+    font-family: var(--font-body);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    animation: textGlow 2s ease-in-out infinite alternate;
+}
+
+.hero-content h1 {
+    margin: 0;
+    color: var(--text-primary);
+    font-family: var(--font-heading);
+    font-size: clamp(48px, 6vw, 82px);
+    font-weight: 400;
+    line-height: 1.04;
+    letter-spacing: 1px;
+}
+
+.hero-name {
+    color: var(--primary-color);
+}
+
+.hero-role {
+    color: transparent;
+    -webkit-text-stroke: 1px var(--primary-color);
+}
+
+.hero-description {
+    max-width: 560px;
+    margin-top: 28px;
+    color: var(--text-secondary);
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+.hero-skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 27px;
+}
+
+.hero-skills span {
+    padding: 10px 14px;
+    border: 1px solid rgba(255, 90, 31, 0.25);
+    border-radius: var(--radius-sm);
+    background: rgba(255, 90, 31, 0.04);
+    color: var(--text-primary);
+    font-family: var(--font-body);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    transition: var(--transition-normal);
+}
+
+.hero-skills span:hover {
+    transform: translateY(-4px);
+    border-color: var(--primary-color);
+    color: var(--primary-light);
+    box-shadow: var(--shadow-lg);
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 35px;
+}
+
+.hero-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    min-height: 52px;
+    padding: 0 24px;
+    border: 1px solid transparent;
+    border-radius: var(--radius-sm);
+    font-family: var(--font-body);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    text-decoration: none;
+    transition: var(--transition-normal);
+}
+
+.primary-btn {
+    border-color: var(--primary-color);
+    background: var(--primary-color);
+    color: var(--secondary-color);
+}
+
+.primary-btn span {
+    font-size: 20px;
+    transition: transform var(--transition-normal);
+}
+
+.primary-btn:hover {
+    transform: translateY(-4px);
+    background: var(--primary-light);
+    box-shadow: 0 0 30px rgba(255, 90, 31, 0.3);
+}
+
+.primary-btn:hover span {
+    transform: translate(4px, -4px);
+}
+
+.secondary-btn {
+    border-color: rgba(255, 255, 255, 0.25);
+    color: var(--text-primary);
+}
+
+.secondary-btn:hover {
+    transform: translateY(-4px);
+    border-color: var(--primary-color);
+    color: var(--primary-light);
+}
+
+.hero-scroll {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: fit-content;
+    margin-top: 45px;
+    color: var(--text-muted);
+    font-family: var(--font-body);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-decoration: none;
+    transition: color var(--transition-normal);
+}
+
+.hero-scroll>span:first-child {
+    width: 35px;
+    height: 1px;
+    background: var(--primary-color);
+}
+
+.hero-scroll:hover {
+    color: var(--primary-light);
+}
+
+.scroll-arrow {
+    color: var(--primary-color);
+    font-size: 18px;
+    animation: scrollArrowMove 1.5s ease-in-out infinite;
+}
+
+.hero-btn svg {
+    font-size: 19px;
+    transition: transform 0.3s ease;
+}
+
+.hero-btn:hover svg {
+    transform: translate(3px, -3px);
+}
+
+.hero-profile-visual {
+    position: relative;
+    z-index: 2;
+    flex: 0 1 45%;
+    width: 45%;
+    max-width: 570px;
+    height: 100%;
+    max-height: 760px;
+    min-width: 0;
+    align-self: flex-end;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.hero-profile-glow {
+    position: absolute;
+    z-index: 0;
+    width: 95%;
+    aspect-ratio: 1;
+    top: 12%;
+    left: 2.5%;
+    border-radius: 50%;
+    background: radial-gradient(circle,
+            rgba(255, 90, 31, 0.2),
+            rgba(255, 90, 31, 0.06) 45%,
+            transparent 70%);
+    filter: blur(25px);
+    pointer-events: none;
+}
+
+.hero-profile-ring {
+    position: absolute;
+    z-index: 0;
+    width: 85%;
+    aspect-ratio: 1;
+    top: 18%;
+    left: 8%;
+    border: 1px solid rgba(255, 90, 31, 0.16);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.hero-profile-label {
+    position: absolute;
+    z-index: 3;
+    top: 10%;
+    left: 5%;
+    right: 5%;
+    display: flex;
+    justify-content: space-between;
+    color: var(--text-muted);
+    font-family: var(--font-body);
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.hero-profile-frame {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.hero-profile-image {
+    display: block;
+    position: relative;
+    width: 100%;
+    height: 100%;
+    max-height: 80%;
+    object-fit: contain;
+    object-position: center bottom;
+    filter: drop-shadow(0 0 25px rgba(255, 90, 31, 0.12));
+    animation: profileReveal 1s ease both;
+}
+
+.hero-profile-tag {
+    position: absolute;
+    z-index: 4;
+    right: 0;
+    bottom: 17%;
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    min-width: 220px;
+    padding: 16px 18px;
+    border: 1px solid rgba(255, 90, 31, 0.3);
+    background: rgba(11, 11, 11, 0.92);
+    backdrop-filter: blur(12px);
+}
+
+.hero-profile-tag-line {
+    width: 3px;
+    height: 38px;
+    flex-shrink: 0;
+    background: var(--primary-color);
+    box-shadow: 0 0 12px rgba(255, 90, 31, 0.5);
+}
+
+.hero-profile-tag div {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.hero-profile-tag strong {
+    color: var(--text-primary);
+    font-family: var(--font-heading);
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.hero-profile-tag small {
+    color: var(--text-muted);
+    font-family: var(--font-body);
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+.hero-profile-tag svg {
+    margin-left: auto;
+    color: var(--primary-color);
+    font-size: 18px;
+}
+
+.hero-profile-index {
+    position: absolute;
+    z-index: 4;
+    right: 2%;
+    bottom: 5%;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--text-muted);
+    font-family: var(--font-body);
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.hero-profile-index-line {
+    width: 35px;
+    height: 1px;
+    background: var(--primary-color);
+}
+
+.hero-profile-side-text {
+    position: absolute;
+    z-index: 3;
+    right: -2%;
+    top: 30%;
+    writing-mode: vertical-rl;
+    color: var(--text-muted);
+    font-family: var(--font-body);
+    font-size: 9px;
+    letter-spacing: 3px;
+}
+
+.hero-profile-corner {
+    position: absolute;
+    z-index: 3;
+    width: 25px;
+    height: 25px;
+    pointer-events: none;
+}
+
+.hero-profile-corner-top {
+    top: 17%;
+    left: 0;
+    border-top: 2px solid var(--primary-color);
+    border-left: 2px solid var(--primary-color);
+}
+
+.hero-profile-corner-bottom {
+    right: 0;
+    bottom: 12%;
+    border-right: 2px solid var(--primary-color);
+    border-bottom: 2px solid var(--primary-color);
+}
+
+@keyframes profileReveal {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes scrollArrowMove {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(5px);
+    }
+}
+
+@keyframes heroReveal {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes introFloat {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-3px);
+    }
+}
+
+@keyframes dotPulse {
+
+    0%,
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+    50% {
+        opacity: 0.4;
+        transform: scale(0.7);
+    }
+}
+
+@keyframes textGlow {
+    from {
+        opacity: 0.65;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@media (max-width: 900px) {
+    .hero-section {
+        padding: 0 4%;
+        gap: 15px;
+    }
+
+    .hero-content {
+        flex-basis: 55%;
+        padding-right: 10px;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(42px, 6vw, 65px);
+    }
+
+    .hero-profile-visual {
+        flex-basis: 45%;
+        width: 45%;
+    }
+
+    .hero-profile-tag {
+        right: -2%;
+        min-width: 185px;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-section {
+        height: auto;
+        min-height: calc(100svh - 75px);
+        padding: 45px 6% 0;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 25px;
+        overflow: hidden;
+    }
+
+    .hero-content {
+        flex: none;
+        width: 100%;
+        max-width: none;
+        padding: 25px 0 0;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(43px, 10vw, 68px);
+        letter-spacing: 0;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    .hero-scroll {
+        margin-top: 35px;
+    }
+
+    .hero-profile-visual {
+        flex: none;
+        width: 100%;
+        max-width: 440px;
+        height: min(105vw, 480px);
+        min-height: 320px;
+        margin: 0 auto;
+        align-self: center;
+    }
+
+    .hero-profile-label {
+        top: 4%;
+    }
+
+    .hero-profile-tag {
+        right: 0;
+        bottom: 17%;
+    }
+
+    .hero-profile-ring {
+        top: 10%;
+    }
+
+    .hero-profile-side-text {
+        right: 0;
+    }
+
+    .hero-profile-corner-top {
+        top: 10%;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-section {
+        padding: 35px 6% 0;
+    }
+
+    .hero-content {
+        padding: 25px 0 0;
+    }
+
+    .hero-intro {
+        gap: 7px;
+    }
+
+    .intro-text {
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+    .hero-description {
+        font-size: 13px;
+    }
+
+    .hero-skills {
+        gap: 8px;
+    }
+
+    .hero-skills span {
+        padding: 8px 10px;
+        font-size: 9px;
+    }
+
+    .hero-actions {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .hero-btn {
+        width: 100%;
+    }
+
+    .hero-scroll {
+        margin-top: 30px;
+    }
+
+    .hero-profile-visual {
+        height: 105vw;
+        min-height: 300px;
+        max-height: 430px;
+    }
+
+    .hero-profile-tag {
+        right: 0;
+        bottom: 17%;
+        min-width: 180px;
+        padding: 12px 14px;
+    }
+
+    .hero-profile-tag strong {
+        font-size: 10px;
+    }
+
+    .hero-profile-tag small {
+        font-size: 8px;
+    }
+
+    .hero-profile-side-text {
+        right: 0;
+        font-size: 7px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .hero-profile-image,
+    .hero-content,
+    .hero-intro,
+    .intro-dot,
+    .intro-text,
+    .scroll-arrow {
+        animation: none;
+    }
+}

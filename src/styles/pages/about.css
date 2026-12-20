@@ -1,0 +1,519 @@
+
+.about-page {
+    min-height: calc(100vh - 80px);
+    background: #090909;
+    color: #f5f5f5;
+    font-family: "Inter", sans-serif;
+    overflow: hidden;
+}
+
+.about-main {
+    width: min(1320px, 90%);
+    min-height: calc(100vh - 80px);
+    margin: auto;
+    padding: 28px 0 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.about-topline {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 17px;
+    border-bottom: 1px solid #252525;
+}
+
+.about-status {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #ff5722;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.about-status-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #ff5722;
+    box-shadow: 0 0 10px #ff5722;
+}
+
+.about-index {
+    color: #777;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+}
+
+.about-layout {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    align-items: center;
+    gap: 65px;
+    padding: 35px 0 30px;
+    border-bottom: 1px solid #252525;
+}
+
+.about-intro {
+    max-width: 650px;
+}
+
+.about-kicker {
+    display: block;
+    color: #ff5722;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.about-intro h1 {
+    margin: 15px 0 18px;
+    font-family: "Oswald", sans-serif;
+    font-size: clamp(45px, 5.2vw, 75px);
+    font-weight: 700;
+    line-height: 1.08;
+    letter-spacing: 0.2px;
+    color: #f5f5f5;
+}
+
+.about-outline {
+    color: transparent;
+    -webkit-text-stroke: 1px #ff5722;
+}
+
+.about-orange {
+    color: #ff5722;
+}
+
+.about-description {
+    max-width: 510px;
+    margin: 0;
+    color: #999;
+    font-size: 13px;
+    line-height: 1.85;
+}
+
+.about-location {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 17px;
+    color: #888;
+    font-size: 11px;
+}
+
+.about-location svg {
+    color: #ff5722;
+    font-size: 14px;
+}
+
+.about-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.about-button-primary,
+.about-button-secondary {
+    min-height: 43px;
+    padding: 0 18px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    text-decoration: none;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    transition: 0.3s ease;
+}
+
+.about-button-primary {
+    background: #ff5722;
+    color: #090909;
+    border: 1px solid #ff5722;
+}
+
+.about-button-primary:hover {
+    background: transparent;
+    color: #ff5722;
+}
+
+.about-button-primary svg {
+    font-size: 16px;
+}
+
+.about-button-secondary {
+    border: 1px solid #393939;
+    color: #eee;
+}
+
+.about-button-secondary:hover {
+    border-color: #ff5722;
+    color: #ff5722;
+}
+
+.about-profile {
+    position: relative;
+    padding: 27px;
+    border: 1px solid #292929;
+    background:
+        radial-gradient(
+            circle at 100% 0%,
+            rgba(255, 87, 34, 0.10),
+            transparent 55%
+        ),
+        #101010;
+}
+
+.about-profile-number {
+    position: absolute;
+    right: 25px;
+    top: 18px;
+    color: #282828;
+    font-family: "Oswald", sans-serif;
+    font-size: 52px;
+    font-weight: 700;
+}
+
+.about-profile-heading {
+    position: relative;
+    padding-bottom: 18px;
+    border-bottom: 1px solid #292929;
+}
+
+.about-profile-heading > span {
+    color: #ff5722;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.about-profile-heading h2 {
+    margin: 8px 0 0;
+    font-family: "Oswald", sans-serif;
+    font-size: 25px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+}
+
+.about-profile-content {
+    padding: 12px 0;
+}
+
+.about-profile-content p {
+    margin: 9px 0;
+    color: #999;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.about-profile-footer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    padding-top: 16px;
+    border-top: 1px solid #292929;
+}
+
+.about-profile-footer span {
+    padding: 7px 9px;
+    border: 1px solid #303030;
+    color: #aaa;
+    font-size: 8px;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+}
+
+.about-bottom-grid {
+    display: grid;
+    grid-template-columns: 1.45fr 0.75fr;
+    gap: 35px;
+    padding: 27px 0 22px;
+}
+
+.about-section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 17px;
+}
+
+.about-section-heading h2 {
+    margin: 5px 0 0;
+    font-family: "Oswald", sans-serif;
+    font-size: 27px;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: 0.3px;
+}
+
+.about-section-heading h2 span {
+    color: #ff5722;
+}
+
+.about-section-count {
+    padding-bottom: 4px;
+    color: #777;
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+.about-focus-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+}
+
+.about-focus-card {
+    min-height: 125px;
+    padding: 14px 15px;
+    border: 1px solid #282828;
+    background: #101010;
+    transition: 0.3s ease;
+}
+
+.about-focus-card:hover {
+    border-color: #ff5722;
+    background: #15110f;
+    transform: translateY(-3px);
+}
+
+.about-focus-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 9px;
+}
+
+.about-focus-card-top > span {
+    color: #666;
+    font-family: "Oswald", sans-serif;
+    font-size: 11px;
+}
+
+.about-focus-icon {
+    color: #ff5722;
+    font-size: 17px;
+}
+
+.about-focus-card h3 {
+    margin: 0 0 5px;
+    color: #eee;
+    font-family: "Oswald", sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 0.2px;
+}
+
+.about-focus-card p {
+    margin: 0;
+    color: #888;
+    font-size: 10px;
+    line-height: 1.6;
+}
+
+.about-education-card {
+    padding: 17px;
+    border: 1px solid #292929;
+    background: #101010;
+}
+
+.about-education-icon {
+    width: 34px;
+    height: 34px;
+    display: grid;
+    place-items: center;
+    margin-bottom: 12px;
+    background: rgba(255, 87, 34, 0.1);
+    color: #ff5722;
+    font-size: 18px;
+}
+
+.about-education-label {
+    color: #ff5722;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+}
+
+.about-education-card h3 {
+    margin: 9px 0;
+    color: #eee;
+    font-family: "Oswald", sans-serif;
+    font-size: 19px;
+    font-weight: 600;
+    line-height: 1.35;
+}
+
+.about-education-card > p {
+    margin: 0;
+    color: #888;
+    font-size: 10px;
+    line-height: 1.7;
+}
+
+.about-education-divider {
+    height: 1px;
+    margin: 15px 0 11px;
+    background: #292929;
+}
+
+.about-education-meta {
+    display: flex;
+    justify-content: space-between;
+    color: #777;
+    font-size: 8px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.about-quote {
+    margin-top: 12px;
+    padding: 12px 15px;
+    border-left: 2px solid #ff5722;
+    background: #101010;
+}
+
+.about-quote > span {
+    color: #ff5722;
+    font-size: 8px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.about-quote p {
+    margin: 7px 0 0;
+    color: #aaa;
+    font-family: "Oswald", sans-serif;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.about-page-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: auto;
+    padding: 13px 0 3px;
+    border-top: 1px solid #252525;
+    color: #666;
+    font-size: 8px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+}
+
+@media (min-width: 1500px) {
+    .about-main {
+        width: min(1400px, 88%);
+    }
+
+    .about-layout {
+        padding: 45px 0 35px;
+    }
+
+    .about-intro h1 {
+        font-size: 82px;
+    }
+
+    .about-focus-card {
+        min-height: 140px;
+    }
+}
+
+@media (max-width: 1000px) {
+    .about-layout {
+        gap: 30px;
+    }
+
+    .about-bottom-grid {
+        grid-template-columns: 1.2fr 0.8fr;
+        gap: 22px;
+    }
+
+    .about-intro h1 {
+        font-size: clamp(43px, 6vw, 65px);
+    }
+}
+
+@media (max-width: 760px) {
+    .about-main {
+        width: 90%;
+    }
+
+    .about-layout {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding: 30px 0;
+    }
+
+    .about-intro h1 {
+        font-size: clamp(48px, 10vw, 68px);
+    }
+
+    .about-profile {
+        padding: 22px;
+    }
+
+    .about-bottom-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .about-focus-card {
+        min-height: 130px;
+    }
+
+    .about-page-footer {
+        margin-top: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .about-main {
+        width: 88%;
+        padding-top: 20px;
+    }
+
+    .about-index {
+        font-size: 8px;
+    }
+
+    .about-intro h1 {
+        font-size: 45px;
+        line-height: 1.12;
+    }
+
+    .about-description {
+        font-size: 12px;
+    }
+
+    .about-actions {
+        flex-wrap: wrap;
+    }
+
+    .about-button-primary,
+    .about-button-secondary {
+        min-height: 41px;
+        padding: 0 13px;
+        font-size: 9px;
+    }
+
+    .about-focus-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-focus-card {
+        min-height: 115px;
+    }
+
+    .about-page-footer {
+        flex-direction: column;
+        gap: 7px;
+        font-size: 7px;
+    }
+}

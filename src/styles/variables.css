@@ -1,0 +1,50 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+:root {
+    --primary-color: #FF5A1F;
+    --primary-dark: #E6450B;
+    --primary-light: #FF7848;
+
+    --secondary-color: #0B0B0B;
+    --secondary-dark: #050505;
+    --secondary-light: #191919;
+
+    --accent-color: #FF5A1F;
+    --accent-dark: #E6450B;
+    --accent-light: #FF956F;
+
+    --background-color: #0B0B0B;
+    --background-light: #141414;
+    --background-dark: #050505;
+
+    --text-primary: #F5F5F5;
+    --text-secondary: #A5A5A5;
+    --text-muted: #737373;
+
+    --color-white: #FFFFFF;
+    --color-black: #000000;
+    --color-border: #292929;
+
+    --color-success: #22C55E;
+    --color-warning: #FACC15;
+    --color-error: #EF4444;
+
+    --font-heading: "Bebas Neue", sans-serif;
+    --font-editorial: "Playfair Display", serif;
+    --font-body: "Inter", sans-serif;
+
+    --radius-sm: 2px;
+    --radius-md: 12px;
+    --radius-lg: 18px;
+    --radius-xl: 24px;
+
+    --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.2);
+    --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.3);
+    --shadow-lg: 0 15px 40px rgba(255, 90, 31, 0.12);
+
+    --transition-fast: 0.2s ease;
+    --transition-normal: 0.3s ease;
+
+    --container-width: 1400px;
+}

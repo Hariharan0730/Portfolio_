@@ -1,0 +1,66 @@
+.home-page {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    isolation: isolate;
+    overflow: hidden;
+    background: var(--background-color);
+    color: var(--text-primary);
+}
+
+.home-page::before {
+    content: "";
+    position: absolute;
+    top: 4%;
+    right: -15%;
+    width: 600px;
+    height: 600px;
+    border-radius: 50%;
+    background: radial-gradient(
+        circle,
+        rgba(255, 90, 31, 0.09),
+        transparent 70%
+    );
+    pointer-events: none;
+    z-index: -1;
+}
+
+.home-hero-wrapper,
+.home-about-wrapper,
+.home-projects-wrapper,
+.home-skills-wrapper,
+.home-cta-wrapper {
+    position: relative;
+    width: 100%;
+    z-index: 1;
+}
+
+.home-hero-wrapper {
+    min-height: calc(100vh - 100px);
+}
+
+.home-about-wrapper,
+.home-projects-wrapper,
+.home-skills-wrapper,
+.home-cta-wrapper {
+    padding: 0;
+}
+
+@media (max-width: 768px) {
+    .home-hero-wrapper {
+        min-height: auto;
+    }
+
+    .home-about-wrapper,
+    .home-projects-wrapper,
+    .home-skills-wrapper,
+    .home-cta-wrapper {
+        padding: 0;
+    }
+
+    .home-page::before {
+        width: 350px;
+        height: 350px;
+        right: -35%;
+    }
+}

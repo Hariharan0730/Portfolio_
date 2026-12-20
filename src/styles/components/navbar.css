@@ -1,0 +1,315 @@
+
+.navbar {
+    width: 100%;
+    padding: 22px 6%;
+    background: #0B0B0B;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(255, 90, 31, 0.18);
+}
+
+.nav-container {
+    max-width: 1450px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.nav-logo {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+    color: #F5F5F5;
+    font-family: var(--font-heading);
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    text-decoration: none;
+}
+
+.nav-logo sup {
+    color: #FF5A1F;
+    font-size: 12px;
+    margin-top: -15px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 36px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links li a {
+    position: relative;
+    display: inline-block;
+    padding: 12px 0 12px 13px;
+    color: #858585;
+    font-family: var(--font-body);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.nav-links li a::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 50%;
+    width: 3px;
+    height: 0;
+    transform: translateY(-50%);
+    background: #FF5A1F;
+    box-shadow: 0 0 12px #FF5A1F;
+    transition: height 0.3s ease;
+}
+
+.nav-links li a:hover,
+.nav-links li a.active {
+    color: #FF7848;
+}
+
+.nav-links li a:hover::before,
+.nav-links li a.active::before {
+    height: 22px;
+}
+
+.mobile-menu-toggle {
+    display: none;
+    width: 30px;
+    height: 30px;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    border-radius: var(--radius-sm);
+    border: 1px solid rgba(255, 90, 31, 0.2);
+    background: #19191D;
+    color: #FF5A1F;
+    font-size: 27px;
+    cursor: pointer;
+    position: relative;
+    z-index: 1003;
+    transition: all 0.3s ease;
+}
+
+.mobile-menu-toggle:hover {
+    background: #242429;
+    border-color: #FF5A1F;
+    box-shadow: 0 0 18px rgba(255, 90, 31, 0.15);
+}
+
+.mobile-menu-toggle:active {
+    transform: scale(0.94);
+}
+
+.mobile-nav-panel {
+    display: none;
+}
+
+.mobile-nav-backdrop {
+    display: none;
+}
+
+@media (max-width: 900px) {
+    .navbar {
+        padding: 18px 4%;
+    }
+
+    .nav-links {
+        gap: 22px;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        padding: 15px 5%;
+    }
+
+    .nav-logo {
+        font-size: 27px;
+        position: relative;
+        z-index: 1003;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .mobile-menu-toggle {
+        display: flex;
+    }
+
+    .mobile-nav-panel {
+        display: block;
+        position: absolute;
+        top: calc(100% + 10px);
+        left: 5%;
+        width: 90%;
+        padding: 12px;
+        border-radius: 20px;
+        background: #111114;
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.55);
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+        transform: translateY(-12px) scale(0.98);
+        transform-origin: top center;
+        transition: opacity 0.3s ease, visibility 0.3s ease,
+            transform 0.3s ease;
+        z-index: 1002;
+    }
+
+    .mobile-nav-panel.panel-visible {
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+        transform: translateY(0) scale(1);
+    }
+
+    .spotlight-content {
+        width: 100%;
+        padding: 20px 14px 17px;
+        background: #191919;
+        border-radius: 15px;
+    }
+
+    .spotlight-label {
+        display: block;
+        margin-bottom: 14px;
+        color: #FF875C;
+        font-family: var(--font-body);
+        font-size: 11px;
+        font-weight: 500;
+        letter-spacing: 0.4px;
+    }
+
+    .spotlight-current {
+        margin: 0 0 15px;
+        color: #F5F5F5;
+        font-family: var(--font-heading);
+        font-size: 25px;
+        font-weight: 700;
+    }
+
+    .spotlight-links {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 7px;
+    }
+
+    .spotlight-link {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 34px;
+        padding: 8px 12px;
+        border-radius: 30px;
+        background: #303034;
+        color: #E0E0E0;
+        font-family: var(--font-body);
+        font-size: 12px;
+        font-weight: 500;
+        text-decoration: none;
+        transition: all 0.25s ease;
+    }
+
+    .spotlight-link:hover {
+        background: #45454A;
+        color: #FFFFFF;
+        transform: translateY(-2px);
+    }
+
+    .spotlight-link.spotlight-active {
+        background: #FF5A1F;
+        color: #FFFFFF;
+        box-shadow: 0 3px 12px rgba(255, 90, 31, 0.15);
+    }
+
+    .spotlight-destination {
+        display: block;
+        margin-top: 16px;
+        color: #85858A;
+        font-family: var(--font-body);
+        font-size: 10px;
+        letter-spacing: 0.4px;
+    }
+
+    .spotlight-hint {
+        padding: 13px 5px 0;
+        color: #85858A;
+        font-family: var(--font-body);
+        font-size: 10px;
+        text-align: center;
+        letter-spacing: 0.3px;
+    }
+
+    .mobile-nav-backdrop {
+        display: block;
+        position: fixed;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.55);
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+        transition: opacity 0.3s ease, visibility 0.3s ease;
+        z-index: 1001;
+    }
+
+    .mobile-nav-backdrop.backdrop-visible {
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+    }
+}
+
+@media (max-width: 380px) {
+    .navbar {
+        padding: 13px 4%;
+    }
+
+    .nav-logo {
+        font-size: 24px;
+    }
+
+    .mobile-menu-toggle {
+        width: 44px;
+        height: 44px;
+        font-size: 25px;
+    }
+
+    .mobile-nav-panel {
+        left: 4%;
+        width: 92%;
+    }
+
+    .spotlight-content {
+        padding: 16px 11px 14px;
+    }
+
+    .spotlight-current {
+        font-size: 23px;
+    }
+
+    .spotlight-link {
+        padding: 7px 9px;
+        font-size: 10px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .mobile-menu-toggle,
+    .mobile-nav-panel,
+    .mobile-nav-backdrop,
+    .spotlight-link {
+        transition: none;
+    }
+}
