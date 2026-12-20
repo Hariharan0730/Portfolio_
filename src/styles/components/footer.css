@@ -44,13 +44,6 @@
     color: var(--primary-color);
 }
 
-.footer-logo sup {
-    margin-left: 3px;
-    color: var(--primary-color);
-    font-family: var(--font-body);
-    font-size: 11px;
-}
-
 .footer-description {
     max-width: 350px;
     margin-top: 18px;

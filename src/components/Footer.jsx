@@ -29,7 +29,7 @@ function Footer() {
 
                     <div className="footer-brand">
                         <Link to="/" className="footer-logo">
-                            PORTFOLIO<sup>®</sup>
+                            PORTFOLIO
                         </Link>
 
                         <p className="footer-description">

@@ -30,12 +30,6 @@
     text-decoration: none;
 }
 
-.nav-logo sup {
-    color: #FF5A1F;
-    font-size: 12px;
-    margin-top: -15px;
-}
-
 .nav-links {
     display: flex;
     align-items: center;

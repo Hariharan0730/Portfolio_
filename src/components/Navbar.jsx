@@ -58,7 +58,6 @@ function Navbar() {
                     onClick={() => setMenuOpen(false)}
                 >
                     <span>PORTFOLIO</span>
-                    <sup>®</sup>
                 </Link>
 
                 <ul className="nav-links">
