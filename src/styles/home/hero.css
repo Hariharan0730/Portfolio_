@@ -249,6 +249,34 @@
     pointer-events: none;
 }
 
+.hero-resume-btn {
+    position: absolute;
+    right: 2%;
+    bottom: 14%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: fit-content;
+    padding: 13px 23px;
+    color: #fff;
+    background: var(--primary-color);
+    border: 1px solid var(--primary-color);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: all 0.3s ease;
+    z-index: 5;
+}
+
+.hero-resume-btn:hover {
+    background: transparent;
+    color: var(--primary-color);
+    transform: translateY(-3px);
+}
+
 .hero-profile-ring {
     position: absolute;
     z-index: 0;
@@ -301,8 +329,8 @@
 .hero-profile-tag {
     position: absolute;
     z-index: 4;
-    right: 0;
-    bottom: 17%;
+    right: 2%;
+    bottom: 24%;
     display: flex;
     align-items: center;
     gap: 13px;
@@ -544,9 +572,15 @@
         top: 4%;
     }
 
+    .hero-resume-btn {
+        right: 2%;
+        bottom: 14%;
+        padding: 10px 17px;
+    }
+
     .hero-profile-tag {
-        right: 0;
-        bottom: 17%;
+        right: 2% !important;
+        bottom: 24%;
     }
 
     .hero-profile-ring {
@@ -612,11 +646,15 @@
         max-height: 430px;
     }
 
+    .hero-resume-btn {
+        right: 2%;
+        bottom: 14%;
+        padding: 10px 12px;
+    }
+
     .hero-profile-tag {
-        right: 0;
-        bottom: 17%;
-        min-width: 180px;
-        padding: 12px 14px;
+        right: 2% !important;
+        bottom: 25%;
     }
 
     .hero-profile-tag strong {

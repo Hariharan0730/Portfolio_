@@ -11,9 +11,8 @@ import {
 } from "react-icons/fi";
 import "../styles/components/footer.css";
 
-function Footer() {
-    const currentYear = new Date().getFullYear();
-
+function Footer({ currentYear }) {
+    
     const scrollToTop = () => {
         window.scrollTo({
             top: 0,

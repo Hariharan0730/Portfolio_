@@ -1,6 +1,10 @@
 
 import { Link } from "react-router-dom";
-import { FiArrowUpRight, FiArrowDown } from "react-icons/fi";
+import {
+    FiArrowUpRight,
+    FiArrowDown,
+    FiDownload
+} from "react-icons/fi";
 import ParticleBackground from "./ParticleBackground";
 import "../../styles/home/hero.css";
 
@@ -77,6 +81,15 @@ function Hero() {
 
                     <FiArrowUpRight />
                 </div>
+                <a
+                    href="/Hariharan_Resume.pdf"
+                    download="Hariharan_Resume.pdf"
+                    className="hero-resume-btn"
+                >
+                    <FiDownload />
+                    DOWNLOAD RESUME
+                    <FiArrowUpRight />
+                </a>
 
                 <div className="hero-profile-index">
                     <span>01</span>

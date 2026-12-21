@@ -135,7 +135,25 @@ function About() {
                         </div>
                     </div>
                 </div>
+                <div
+                    className="about-career-objective"
+                    data-reveal="repeat"
+                >
+                    <div className="about-career-heading">
+                        <span className="about-kicker">MY CAREER GOAL</span>
+                        <h2>
+                            CAREER OBJECTIVE<span>.</span>
+                        </h2>
+                    </div>
 
+                    <p>
+                        To build a successful career as a developer by creating
+                        user-friendly and efficient web applications. I aim to
+                        improve my technical skills, learn new technologies and
+                        contribute to meaningful projects.
+                    </p>
+                </div>
+                
                 <div className="about-bottom-grid">
                     <section className="about-focus">
                         <div
